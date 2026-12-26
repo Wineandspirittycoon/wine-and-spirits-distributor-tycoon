@@ -1,0 +1,23 @@
+{
+  "name": "Wine and Spirits Distributor Tycoon",
+  "short_name": "WS Tycoon",
+  "description": "Chicagoland 3-tier wine, spirits, beer & RTD distribution simulator.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a2240",
+  "theme_color": "#0f2e59",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
